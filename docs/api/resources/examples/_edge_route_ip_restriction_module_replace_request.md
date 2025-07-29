@@ -8,6 +8,6 @@ curl \
 -H "Authorization: Bearer {API_KEY}" \
 -H "Content-Type: application/json" \
 -H "Ngrok-Version: 2" \
--d '{"enabled":true,"ip_policy_ids":["ipp_2yJQYfF193f9boKiFSoqlNMatO7","ipp_2yJQYc8iVMG10dwrbUhjFmP9Q7I"]}' \
-https://api.ngrok.com/edges/https/edghts_2yJQYcA9l4JeMm7RlmpXr9EaEMu/routes/edghtsrt_2yJQYaJhRPNlqlNV5X0GzbuKcD5/ip_restriction
+-d '{"enabled":true,"ip_policy_ids":["ipp_30Xp2lFfGe1a0qi8yQiTxztjMd9","ipp_30Xp2k3Nm9iSCGbSNQk96VARlES"]}' \
+https://api.ngrok.com/edges/https/edghts_30Xp2gaM3ayAVLfuHM3CXes8JS5/routes/edghtsrt_30Xp2kR9F1ke5A4PJgylUtNXz7z/ip_restriction
 ```

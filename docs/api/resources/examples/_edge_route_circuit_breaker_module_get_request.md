@@ -7,5 +7,5 @@ curl \
 -X GET \
 -H "Authorization: Bearer {API_KEY}" \
 -H "Ngrok-Version: 2" \
-https://api.ngrok.com/edges/https/edghts_2yJQYeEOqk2DdNZMK96srPMig4x/routes/edghtsrt_2yJQYcsrM3DiQHhx6EvZMEanMrI/circuit_breaker
+https://api.ngrok.com/edges/https/edghts_30Xp2edtmQ7Thq4g6A3k7zRflRf/routes/edghtsrt_30Xp2fgV7fhdelYUusfysMtWR4N/circuit_breaker
 ```

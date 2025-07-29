@@ -7,5 +7,5 @@ curl \
 -X DELETE \
 -H "Authorization: Bearer {API_KEY}" \
 -H "Ngrok-Version: 2" \
-https://api.ngrok.com/ip_restrictions/ipx_2yJQYLwByFYWmJiXmDJspKeRLJh
+https://api.ngrok.com/ip_restrictions/ipx_30Xp2TmxeUO8ujXjiTj8uboHrhJ
 ```

@@ -6,8 +6,8 @@
 {
   "certificate_authorities": [
     {
-      "id": "ca_2yJQZ784z1FZYnzZAJM7mD2HtnV",
-      "uri": "https://api.ngrok.com/certificate_authorities/ca_2yJQZ784z1FZYnzZAJM7mD2HtnV"
+      "id": "ca_30Xp35Ynz06gr0jILDg5x67jVeY",
+      "uri": "https://api.ngrok.com/certificate_authorities/ca_30Xp35Ynz06gr0jILDg5x67jVeY"
     }
   ],
   "enabled": true

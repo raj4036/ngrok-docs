@@ -7,5 +7,5 @@ curl \
 -X GET \
 -H "Authorization: Bearer {API_KEY}" \
 -H "Ngrok-Version: 2" \
-https://api.ngrok.com/edges/https/edghts_2yJQYzNahDW0K7LWMqlNiQgeWSm/mutual_tls
+https://api.ngrok.com/edges/https/edghts_30Xp2xyX22rKRMafJbg8M9f7DEn/mutual_tls
 ```

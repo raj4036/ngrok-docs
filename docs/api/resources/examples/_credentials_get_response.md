@@ -5,12 +5,12 @@
 ```json
 {
   "acl": [],
-  "created_at": "2025-06-10T10:10:21Z",
+  "created_at": "2025-07-29T10:05:42Z",
   "description": "device alpha-2",
-  "id": "cr_2yJQVhIwc6qNaFec9DlMx338PW8",
+  "id": "cr_30XozlGa2Ik4fKsTakI1t7aMblL",
   "metadata": "{\"device_id\": \"d5111ba7-0cc5-4ba3-8398-e6c79e4e89c2\"}",
-  "owner_id": "usr_2yJQVTxrDKuERXvnUxYIyX8PH0W",
+  "owner_id": "usr_30XovRnPLv1hmcb60cV0ruTOhbw",
   "token": null,
-  "uri": "https://api.ngrok.com/credentials/cr_2yJQVhIwc6qNaFec9DlMx338PW8"
+  "uri": "https://api.ngrok.com/credentials/cr_30XozlGa2Ik4fKsTakI1t7aMblL"
 }
 ```
