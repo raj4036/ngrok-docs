@@ -1,4 +1,4 @@
-name: Sync RSS Feed to S3 Buckets
+hjkkname: Sync RSS Feed to S3 Buckets
 
 on:
   schedule:
